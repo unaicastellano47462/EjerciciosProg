@@ -26,7 +26,7 @@ public class Main {
     }
 
     private static void introducirPersonas() {
-        System.out.println("--- REGISTRO DE PERSONAS ---");
+        System.out.println("REGISTRO DE PERSONAS");
 
         while (true) {
             String nombre = pedirTextoLogico("\nIntroduce el nombre ('fin' para terminar): ", true);
@@ -58,7 +58,7 @@ public class Main {
             }
         }
 
-        System.out.println("\n--- PERSONA DE MAYOR EDAD ---");
+        System.out.println("\nPERSONA DE MAYOR EDAD");
         for (Persona p : listaPersonas) {
             if (p.getFechaNacimiento().isEqual(fechaMasAntigua)) {
                 System.out.println("- " + p.getNombre() + " (" + p.getEdad() + " años)");
@@ -67,7 +67,7 @@ public class Main {
     }
 
     private static void mostrarPersonasElche() {
-        System.out.println("\n--- PERSONAS QUE VIVEN EN ELCHE ---");
+        System.out.println("\nPERSONAS QUE VIVEN EN ELCHE");
         boolean hayDeElche = false;
 
         for (Persona p : listaPersonas) {
@@ -91,11 +91,9 @@ public class Main {
             }
         }
 
-        System.out.println("\n--- MAYORES DE EDAD ---");
+        System.out.println("\nMAYORES DE EDAD");
         System.out.println("Número de personas mayores de edad: " + contador);
     }
-
-    // --- MÉTODOS DE VALIDACIÓN ---
 
     private static String pedirTextoLogico(String mensaje, boolean permitirFin) {
         Pattern patronLetras = Pattern.compile(".*[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ].*");
